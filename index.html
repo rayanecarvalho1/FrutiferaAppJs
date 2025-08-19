@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cadastro de fruteiras</title>
+
+    <!-- Bootstrap e css -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" href="assets/style.css">
+  </head>
+
+  <body>
+    <nav class="navbar navbar-expand-lg bg-body-primary">
+      <div class="container d-flex justify-content-between align-items-center">
+        <h2 class="mb-0">Cadastro de Árvores Frutíferas</h2>
+        <button type="button" class="btn btn-primary btn-lg" data-toggle="modal" data-target="#fruteiraModal">+</button>
+      </div>
+    </nav>
+
+    <!-- Carrossel de imagens-->
+    <div id="carouselExampleIndicators" class="carousel slide">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="https://plus.unsplash.com/premium_photo-1666822818207-0a7e77494e9c?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="d-block w-100">
+        </div>
+        <div class="carousel-item">
+          <img src="https://images.unsplash.com/reserve/zU6fwmDaSVWZdCXcZfot_IMG_3838.JPG?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="d-block w-100">
+        </div>
+        <div class="carousel-item">
+          <img src="https://plus.unsplash.com/premium_photo-1686529811831-c8f34a317b28?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="d-block w-100">
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+
+    <div class="container mt-4">
+      <h2 class="text-center">Fruteiras Cadastradas</h2>
+      <p class="text-center">Clique no botão "+" para cadastrar uma nova fruteira.</p>
+
+      <!-- Modal -->
+      <div class="modal fade" id="fruteiraModal" tabindex="-1" role="dialog" aria-labelledby="fruteiraModalLabel" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title" id="fruteiraModalLabel">Cadastrar Fruteira</h5>
+              <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                <span aria-hidden="true">&times;</span>
+              </button>
+            </div>
+            <div class="modal-body">
+              <form id="fruteiraForm">
+                <div class="form-group">
+                  <label for="nomePopular">Nome Popular</label>
+                  <input type="text" class="form-control" id="nomePopular" required>
+                </div>
+                <div class="form-group">
+                  <label for="nomeCientifico">Nome Científico</label>
+                  <input type="text" class="form-control" id="nomeCientifico" required>
+                </div>
+                <div class="form-group">
+                  <label for="producaoMedia">Produção Média (Kg)</label>
+                  <input type="number" class="form-control" id="producaoMedia" required>
+                </div>
+                <div class="form-group">
+                  <label for="dataPlantio">Data do Plantio (dd/mm/aaaa)</label>
+                  <input type="text" class="form-control" id="dataPlantio" required>
+                </div>
+                <button type="submit" class="btn btn-primary">Cadastrar</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div id="fruteirasList" class="mt-4"></div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <script src="src/script.js"></script>
+
+  </body>
+</html>
+
